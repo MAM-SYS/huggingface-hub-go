@@ -1,2 +1,2 @@
-# huggingface_hub_go
+# huggingface-hub-go
 Hugging Face Hub Go Client
