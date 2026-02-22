@@ -1,0 +1,1 @@
+module huggingface_hub_go
